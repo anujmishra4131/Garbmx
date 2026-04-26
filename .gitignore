@@ -1,0 +1,15 @@
+# Node (frontend)
+frontend/vite-project/node_modules/
+frontend/dist/
+
+# Backend (Spring Boot)
+backend/garbmx/target/
+
+# Env files
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store 
